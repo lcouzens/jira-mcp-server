@@ -37,7 +37,7 @@ def test_jira_connection():
         # Use token-based authentication instead of basic auth
         jira = JIRA(
             server=server,
-            token_auth=api_token
+            basic_auth=(email, api_token)
         )
         
         print("✅ Successfully connected to Jira!")
